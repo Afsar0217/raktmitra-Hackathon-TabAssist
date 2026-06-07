@@ -1,0 +1,22 @@
+{
+  "feature_columns": [
+    "calls_to_donations_ratio",
+    "total_calls",
+    "donations_till_date",
+    "frequency_in_days",
+    "days_since_last_donation",
+    "days_since_last_contacted",
+    "days_until_next_eligible",
+    "is_regular_donor",
+    "is_bridge_donor",
+    "cycle_of_donations",
+    "has_donated_before"
+  ],
+  "target_column": "is_inactive",
+  "train_rows": 5556,
+  "validation_rows": 1390,
+  "unique_donors": 6946,
+  "inactive_count": 679,
+  "active_count": 6267,
+  "scale_pos_weight": 9.23
+}

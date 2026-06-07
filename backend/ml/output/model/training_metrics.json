@@ -1,0 +1,56 @@
+{
+  "auc_roc": 1.0,
+  "classification_report": {
+    "0": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1254.0
+    },
+    "1": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 136.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1390.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1390.0
+    }
+  },
+  "hyperparameters": {
+    "objective": "binary:logistic",
+    "eval_metric": "auc",
+    "max_depth": 5,
+    "eta": 0.1,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "scale_pos_weight": 9.23,
+    "seed": 42
+  },
+  "train_rows": 5556,
+  "validation_rows": 1390,
+  "feature_columns": [
+    "calls_to_donations_ratio",
+    "total_calls",
+    "donations_till_date",
+    "frequency_in_days",
+    "days_since_last_donation",
+    "days_since_last_contacted",
+    "days_until_next_eligible",
+    "is_regular_donor",
+    "is_bridge_donor",
+    "cycle_of_donations",
+    "has_donated_before"
+  ],
+  "training_mode": "local_xgboost"
+}

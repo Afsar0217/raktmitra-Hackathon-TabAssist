@@ -1,0 +1,24 @@
+﻿[
+  {
+    "ChannelName": "train",
+    "ContentType": "text/csv",
+    "DataSource": {
+      "S3DataSource": {
+        "S3DataType": "S3Prefix",
+        "S3Uri": "s3://raktmitra-data/processed/train/",
+        "S3DataDistributionType": "FullyReplicated"
+      }
+    }
+  },
+  {
+    "ChannelName": "validation",
+    "ContentType": "text/csv",
+    "DataSource": {
+      "S3DataSource": {
+        "S3DataType": "S3Prefix",
+        "S3Uri": "s3://raktmitra-data/processed/validation/",
+        "S3DataDistributionType": "FullyReplicated"
+      }
+    }
+  }
+]

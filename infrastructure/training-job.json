@@ -1,0 +1,51 @@
+{
+  "TrainingJobName": "raktmitra-churn-train-manual",
+  "RoleArn": "arn:aws:iam::574031549452:role/raktmitra-sagemaker-role",
+  "AlgorithmSpecification": {
+    "TrainingImage": "246618743249.dkr.ecr.us-east-1.amazonaws.com/sagemaker-xgboost:1.5-1",
+    "TrainingInputMode": "File"
+  },
+  "InputDataConfig": [
+    {
+      "ChannelName": "train",
+      "ContentType": "text/csv",
+      "DataSource": {
+        "S3DataSource": {
+          "S3DataType": "S3Prefix",
+          "S3Uri": "s3://raktmitra-data/processed/train/",
+          "S3DataDistributionType": "FullyReplicated"
+        }
+      }
+    },
+    {
+      "ChannelName": "validation",
+      "ContentType": "text/csv",
+      "DataSource": {
+        "S3DataSource": {
+          "S3DataType": "S3Prefix",
+          "S3Uri": "s3://raktmitra-data/processed/validation/",
+          "S3DataDistributionType": "FullyReplicated"
+        }
+      }
+    }
+  ],
+  "OutputDataConfig": {
+    "S3OutputPath": "s3://raktmitra-data/models/"
+  },
+  "ResourceConfig": {
+    "InstanceType": "ml.t3.medium",
+    "InstanceCount": 1,
+    "VolumeSizeInGB": 10
+  },
+  "StoppingCondition": {
+    "MaxRuntimeInSeconds": 3600
+  },
+  "HyperParameters": {
+    "objective": "binary:logistic",
+    "num_round": "200",
+    "max_depth": "5",
+    "eta": "0.1",
+    "scale_pos_weight": "9.3",
+    "eval_metric": "auc"
+  }
+}

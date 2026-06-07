@@ -1,0 +1,12 @@
+[
+  {
+    "Create": {
+      "IndexName": "role-index",
+      "KeySchema": [
+        { "AttributeName": "role", "KeyType": "HASH" },
+        { "AttributeName": "user_id", "KeyType": "RANGE" }
+      ],
+      "Projection": { "ProjectionType": "ALL" }
+    }
+  }
+]

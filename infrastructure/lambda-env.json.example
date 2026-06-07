@@ -1,0 +1,14 @@
+{
+  "Variables": {
+    "DONORS_TABLE": "raktmitra-donors",
+    "REQUESTS_TABLE": "raktmitra-requests",
+    "CONVERSATIONS_TABLE": "raktmitra-conversations",
+    "BEDROCK_MODEL_ID": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "MODEL_BUCKET": "raktmitra-data",
+    "MODEL_METRICS_KEY": "models/xgboost-churn/training_metrics.json",
+    "TWILIO_ACCOUNT_SID": "",
+    "TWILIO_AUTH_TOKEN": "",
+    "TWILIO_FROM_NUMBER": "",
+    "TWILIO_TO_NUMBER": ""
+  }
+}

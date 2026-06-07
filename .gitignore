@@ -1,0 +1,44 @@
+# ── Secrets (NEVER commit) ──────────────────────────────────────
+**/twilio-secrets.ps1
+**/lambda-env.json
+.env
+.env.local
+.env.production
+!.env.example
+
+# ── Dependencies & build output ───────────────────────────────
+node_modules/
+frontend/dist/
+dist-ssr/
+*.local
+
+# ── Deploy artifacts ──────────────────────────────────────────
+**/*.zip
+!**/package-lock.json
+deploy-result.json
+block2-result.json
+score-result.json
+load-result.json
+training-job-tmp.json
+
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+.venv/
+venv/
+
+# ── Logs & OS ─────────────────────────────────────────────────
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE / editor ──────────────────────────────────────────────
+.vscode/
+.idea/
+.cursor/
+*.swp
+*.swo
